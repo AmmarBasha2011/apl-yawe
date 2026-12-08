@@ -1,0 +1,20 @@
+{
+  "name": "yawe",
+  "package": "yawe",
+  "version": "1.0.0",
+  "title": "مكتبة yawe — مكتبة workflow_engine للغة APL للغة APL",
+  "description": "مكتبة workflow_engine للغة APL. كلمات عربية للغة APL تلف حزمة workflow_engine.",
+  "entry": "yawe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yawe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yawe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yawe"
+}
